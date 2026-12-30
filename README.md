@@ -216,3 +216,5 @@ MIT
 ## Support
 
 For issues or questions, check the Sharp documentation: https://sharp.pixelplumbing.com/
+
+Built by [Garrett Siegel](https://garrettsiegel.com/).
